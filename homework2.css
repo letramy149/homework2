@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  background-color: #fefefe;
+  margin: 0;
+  padding: 0;
+}
+
+/* Skip link */
+.skip {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: #ffffff;
+  color: #000;
+  padding: 10px;
+  z-index: 1000;
+}
+.skip:focus {
+  top: 0;
+}
+
+/* Header */
+header {
+  background-color: #2e86c1; 
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Nav updated */
+nav {
+  background-color: #3498db;
+  padding: 10px;
+  text-align: center;
+  display: inline-block;
+  width: 80%;
+}
+
+/* Descendant selector for nav image */
+nav img {
+  width: 10%;
+}
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* COMMENT OUT ORIGINAL LI */
+/*
+li {
+  display: inline-block;
+  width: 150px;
+  margin: 5px;
+}
+*/
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: blue ; 
+}
+
+/* Main */
+main {
+  background-color: #ecf0f1;
+  font-size: 18px;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+/* Headings */
+h1 {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: green;
+  margin-bottom: 10px;
+}
+
+/* Paragraphs */
+p {
+  line-height: 1.6;
+  color: #2c3e50;
+}
+
+/* GRID class styling */
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: space-between;
+  align-items: start;
+  row-gap: 20px;
+}
+
+/* Only images inside .grid = full width */
+.grid img {
+  width: 100%;
+}
+
+/* FLEX class styling */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Footer */
+footer {
+  background-color: #2e86c1;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
